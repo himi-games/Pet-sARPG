@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798700608|114415249';
+const CACHE_VERSION = '1798700850|356232074';
 /** @type {string} */
 const CACHE_PREFIX = 'PETs_RPG-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
